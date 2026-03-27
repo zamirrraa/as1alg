@@ -6,6 +6,8 @@ public class RecursionTasks {
         print1toN(n - 1);
         System.out.print(n + " ");
     }
+    time: O(n)
+    space:O(n)
 
     // task2
     static void printNto1(int n) {
@@ -13,36 +15,48 @@ public class RecursionTasks {
         System.out.print(n + " ");
         printNto1(n - 1);
     }
+     time:O(n)
+    space:O(n)
 
     // task3
     static int sumN(int n) {
         if (n == 1) return 1;
         return n + sumN(n - 1);
     }
+     time:O(n)
+    space:O(n)
 
     // task4
     static int factorial(int n) {
         if (n == 0 || n == 1) return 1;
         return n * factorial(n - 1);
     }
+     time:O(n)
+    space:O(n)
 
     // task5
     static int power(int a, int b) {
         if (b == 0) return 1;
         return a * power(a, b - 1);
     }
+     time:O(a,b)
+    space:O(b)
 
     // task6
     static int sumDigits(int n) {
         if (n == 0) return 0;
         return n % 10 + sumDigits(n / 10);
     }
+     time:O(d)
+    space:O(d)
 
     // task7
     static int countDigits(int n) {
         if (n == 0) return 0;
         return 1 + countDigits(n / 10);
     }
+     time:O(d)
+    space:O(d)
 
     // task8
     static void reverseNumber(int n) {
@@ -50,6 +64,8 @@ public class RecursionTasks {
         System.out.print(n % 10);
         reverseNumber(n / 10);
     }
+         time:O(d)
+    space:O(d)
 
     // task9
     static int fibonacci(int n) {
@@ -57,6 +73,8 @@ public class RecursionTasks {
         if (n == 1) return 1;
         return fibonacci(n - 1) + fibonacci(n - 2);
     }
+     time:O(2^n)
+    space:O(n)
 
     // task10
     static boolean isPalindrome(String s, int left, int right) {
@@ -64,18 +82,24 @@ public class RecursionTasks {
         if (s.charAt(left) != s.charAt(right)) return false;
         return isPalindrome(s, left + 1, right - 1);
     }
+     time:O(n)
+    space:O(n)
 
     // task11
     static int sumArray(int[] arr, int n) {
         if (n == 0) return 0;
         return arr[n - 1] + sumArray(arr, n - 1);
     }
+     time:O(n)
+    space:O(n)
 
     // task12
     static int maxArray(int[] arr, int n) {
         if (n == 1) return arr[0];
         return Math.max(arr[n - 1], maxArray(arr, n - 1));
     }
+     time:O(n)
+    space:O(n)
 
     // task13
     static int countOccurrences(int[] arr, int n, int target) {
@@ -83,6 +107,8 @@ public class RecursionTasks {
         int count = (arr[n - 1] == target) ? 1 : 0;
         return count + countOccurrences(arr, n - 1, target);
     }
+     time:O(n)
+    space:O(n)
 
     // task14
     static boolean linearSearch(int[] arr, int n, int target) {
@@ -90,13 +116,16 @@ public class RecursionTasks {
         if (arr[n - 1] == target) return true;
         return linearSearch(arr, n - 1, target);
     }
+     time:O(n)
+    space:O(n)
 
     // task15
     static boolean isSorted(int[] arr, int n) {
         if (n == 1) return true;
         if (arr[n - 1] < arr[n - 2]) return false;
         return isSorted(arr, n - 1);
-    }
+    } time:O(n)
+    space:O(n)
 
 
     //  main
